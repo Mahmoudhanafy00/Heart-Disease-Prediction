@@ -13,8 +13,7 @@ An educational machine-learning project that demonstrates binary classification 
 - Streamlit interface for entering sample feature values.
 
 ## Dataset
-The project uses `heart.csv`, downloaded from Kaggle. The original Kaggle page/source URL was not retained, so no source link is claimed here. **The dataset file is not included in this repository yet.** Place the CSV beside `app.py` and `model.py` before running the project. Check the original dataset's license/terms before redistributing it publicly.
-
+The project uses `heart.csv`, downloaded from Kaggle.
 The supplied CSV had 1,025 rows; after removing exact duplicate rows, 302 remained.
 
 ## Tech stack
